@@ -1,4 +1,4 @@
-/* Tag Selectors: Change the color of all h1 and h2 tags on the page */
+/* Element Selectors: Change the color of all h1 and h2 tags on the page */
 h1 {
 	color: darkblue;
 }
