@@ -16,19 +16,21 @@
 
 - The `<source>` element lives inside `<video>` or `<audio>` tags.
 - It specifies the path (`src`) and the file type (`type`) of the media asset.
+- The type for MP4 is `video/mp4`, and for MP3 it is `audio/mpeg`.
 - You can list multiple `<source>` tags so the browser can choose the first format it supports.
 
 ### Special Attributes
 
 - `controls` — Displays the native browser interface buttons like play, pause, volume, and fullscreen.
-- `autoplay` — Starts playing the video or audio file automatically as soon as the page loads.
-- `muted` — Silences the audio track by default (Modern browsers require this for `autoplay` to work).
+- `autoplay` — Starts playing the video or audio file automatically as soon as the page loads, if the browser allows it.
+- `muted` — Silences the audio track by default.
 - `loop` — Makes the media automatically restart from the beginning whenever it reaches the end.
-- `poster=""` — Sets a temporary thumbnail image to display before the user clicks the play button.
-- `preload=""` — Controls how much data downloads on page load (`none` for no data, `metadata` for file length only, `auto` for full download).
+- `poster=""` — Sets an image to display before the video starts playing. Only for `<video>`.
+- `preload=""` — Suggests how much data to download on page load (`none` for no data, `metadata` for basic info like the length, `auto` for the full file).
 
 ### Small differences
 
-- `<video>` requires width or height attributes to control its size on screen, while `<audio>` has a fixed layout size.
+- `<video>` can use `width` and `height` attributes. They are optional, but they stop the page from jumping while the video loads.
+- `<audio>` has no `width` attribute, but CSS can change its width.
 - `src` can be placed directly on the main tag for simple files, but using nested `<source>` tags is safer for cross-browser support.
-- `autoplay` works on audio tags freely, but browsers completely block video `autoplay` unless the `muted` attribute is also active.
+- Browsers usually block `autoplay` with sound, for both audio and video. A muted video can usually autoplay.
