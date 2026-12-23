@@ -35,7 +35,7 @@ h2 {
 	width: 400px;
 	background-color: yellow;
 
-	/* 1. Padding: Space INSIDE the box (between text and border). Inherits yellow background. */
+	/* 1. Padding: Space INSIDE the box (between text and border). The yellow background covers it too. */
 	padding: 30px;
 
 	/* 2. Border: The frame around padding. In this case, 5px solid Crimson Red. */
@@ -68,7 +68,7 @@ h2 {
    - Elements with 'display: inline' generate inline boxes that participate strictly in an Inline Formatting Context (IFC).
    - Per W3C specification, 'width' and 'height' properties do not apply to non-replaced inline boxes and are completely ignored. 
    - Vertical margins ('margin-top' and 'margin-bottom') have no effect on the line-box height calculation, making them functionally inactive.
-   - Inline elements are architecturally restricted to text formatting and are never utilized for structural layout layout mechanics.
+   - Inline elements are meant for text content. For layout, use block, flex or grid.
 */
 .inline-example {
 	display: inline;

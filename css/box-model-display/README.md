@@ -49,5 +49,5 @@ The `display` property alters how an element behaves in relation to surrounding 
 ## Key Takeaways
 
 - Margins push elements away from each other; padding creates structural breathing room inside an individual element.
-- Inline elements completely ignore top/bottom margins, top/bottom paddings (in terms of pushing lines away), width, and height.
+- Inline elements like `<span>` ignore top/bottom margins, width, and height. Top/bottom padding is visible but doesn't push other lines away. `<img>` is an exception.
 - To make an inline element respect widths and vertical margins without making it break onto a new line, the display state must be shifted to `display: inline-block`.
