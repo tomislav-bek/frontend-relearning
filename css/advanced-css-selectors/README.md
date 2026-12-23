@@ -51,19 +51,19 @@ Look at this HTML structure:
 
 Beyond child relationships, advanced selectors use sibling connections, input attributes, and user states to apply styles:
 
-### 1. Additional Combinators
+### 1. Grouping and Siblings
 
 - **Grouping (`,`)**: Merges multiple selectors to share the same rules and avoid repeating code (e.g., `h1, h2`).
-- **Adjacent Sibling (`+`)**: Targets an element **only** if it immediately follows another element on the same level (e.g., `h1 + p` targets the first paragraph after a heading).
+- **Adjacent Sibling (`+`)**: Targets an element **only** if it immediately follows another element on the same level (e.g., `h1 + p` targets a paragraph placed right after an `h1`).
 
 ### 2. Attributes and States
 
 - **Attribute Selector (`[]`)**: Targets elements based on the specific configuration settings inside their HTML opening tag (e.g., `input[type="email"]`).
-- **Pseudo-classes (`:`)**: Dynamic selectors that change styles based on user actions, such as moving the mouse cursor (e.g., `a:hover`).
+- **Pseudo-classes (`:`)**: Target elements in a certain state or position. Some react to user actions (e.g., `a:hover`), others describe position (e.g., `li:first-child`).
 - **Pseudo-elements (`::`)**: Targets a specific sub-part of an element's content, like the temporary text inside an input box before typing (e.g., `input::placeholder`).
 
 ## Key Takeaways
 
-- Combinators significantly reduce the need to add class names to every single HTML tag, keeping your markup clean and clean.
+- Combinators significantly reduce the need to add class names to every single HTML tag, keeping your markup clean.
 - The child selector (`>`) is strict (Level 1 only), while the descendant selector (`space`) is broad (all levels deep).
-- Pseudo-classes change styles dynamically based on user behavior without needing JavaScript.
+- Pseudo-classes like `:hover` change styles based on user behavior without needing JavaScript.
