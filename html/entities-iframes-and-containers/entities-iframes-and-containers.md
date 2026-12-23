@@ -20,8 +20,8 @@ The `<iframe>` element is used to embed another HTML document or web page direct
 HTML entities are text shortcuts used to render characters that are either reserved by HTML syntax or hard to type on a standard keyboard. They always start with an ampersand (`&`) and end with a semicolon (`;`).
 
 - **Reserved Characters**: Symbols like `<` and `>` are part of the HTML structural syntax. Writing them directly in plain text confuses the browser parser, which mistakes them for HTML tags and breaks the page layout.
-- **&lt; (Less Than)**: Safely prints the `<` symbol on the screen without opening a tag.
-- **&gt; (Greater Than)**: Safely prints the `>` symbol on the screen without closing a tag.
+- **`&lt;` (Less Than)**: Safely prints the `<` symbol on the screen without opening a tag.
+- **`&gt;` (Greater Than)**: Safely prints the `>` symbol on the screen without closing a tag.
 
 ## Why this matters
 
