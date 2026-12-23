@@ -19,7 +19,7 @@ Personal notes on how I set up Git and GitHub for the first time.
 
 ### 2. Git configuration
 
-- Configured name and email globally — this signs every commit.
+- Configured name and email globally — this labels every commit with my name.
 - `git config --global user.name "Your Name"`
 - `git config --global user.email "your@email.com"`
 - To verify: `git config --global --list`
@@ -42,7 +42,7 @@ Personal notes on how I set up Git and GitHub for the first time.
 - Navigated to Desktop in terminal:
 - `cd Desktop`
 - Cloned the repo:
-- `git clone https://github.com`
+- `git clone https://github.com/<username>/<repository>.git`
 - This created a local folder connected to GitHub.
 - Opened it in VS Code with right click → Open with Code.
 
@@ -56,7 +56,9 @@ Personal notes on how I set up Git and GitHub for the first time.
 ### 7. Authentication issue
 
 - Git push asked for username and password.
-- GitHub no longer accepts regular passwords — it needs a Personal Access Token.
+- GitHub no longer accepts regular passwords for Git.
+- There are two ways to log in: sign in through the browser when the popup appears (easier), or use a Personal Access Token.
+- I used a token.
 
 **How to generate a token:**
 
@@ -67,7 +69,7 @@ Personal notes on how I set up Git and GitHub for the first time.
 - Scope: check only `repo`
 - Copy the token immediately — GitHub shows it only once.
 - Windows saved the token via a popup (Windows Credential Manager).
-- Next push will work without asking again.
+- Next push will work without asking again, until the token expires.
 
 ---
 
@@ -82,11 +84,7 @@ If Git operations fail with `remote: Invalid username or token. Authentication f
     git credential-manager github login
     ```
 
-    When the credential popup appears, type your GitHub username (`username`) and **paste your Personal Access Token as the password**.
-
-    ```
-    Type or paste your token immediately when prompted, and press Enter to lock it in.
-    ```
+    When the credential popup appears, sign in through the browser, or choose the token option and paste your Personal Access Token.
 
 ## DAILY WORKFLOW
 
