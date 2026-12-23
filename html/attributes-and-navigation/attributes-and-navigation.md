@@ -20,5 +20,5 @@ Internal navigation allows users to jump or scroll to specific parts of the same
 
 ## Why this matters
 
-- **Modern Layouts**: This methodology is essential for building single-page applications (SPAs) and landing pages.
+- **Common Uses**: Page anchors are used for menus on landing pages, tables of contents, and "back to top" links.
 - **Code Organization**: It prepares the HTML structure for future CSS styling and JavaScript functionality.
