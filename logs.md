@@ -404,3 +404,26 @@
 **Problems**
 
 - None.
+
+---
+
+### 23.12.2026
+
+### Repository Review & Fact Check
+
+**Process**
+
+- Reviewed the whole repository after a longer break, with the help of AI (Claude).
+- Fixed code mistakes: selector names, an overlapping table cell, broken media links, a missing iframe title, and the heading structure.
+- Corrected wrong facts in the HTML, CSS, and Git notes.
+- Corrected the first three dates in this log.
+- Added a note about using AI to the README.
+- Committed the changes in small steps, one topic at a time.
+
+**Learning**
+
+- Nothing new. This was a review and correction of existing work.
+
+**Problems**
+
+- None.
