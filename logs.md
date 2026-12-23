@@ -1,6 +1,6 @@
 ## Log
 
-### 13.04.2025
+### 13.04.2026
 
 ### Git & GitHub Setup Notes
 
@@ -26,7 +26,7 @@
 
 ---
 
-### 14.04.2025
+### 14.04.2026
 
 ### HTML Boilerplate and Headings
 
@@ -46,7 +46,7 @@
 - The viewport meta tag makes the page responsive to screen size.
 - `h1-h6` are semantic, not just visual — search engines read the hierarchy.
 - Only one `h1` per page.
-- `p` tags wrap visible body text.
+- `p` tags wrap paragraphs of text.
 
 **Problems**
 
@@ -54,7 +54,7 @@
 
 ---
 
-### 15.04.2025
+### 15.04.2026
 
 ### Links & Images
 
@@ -68,7 +68,7 @@
 
 - `<a>` requires `href` to function — without it, it renders as plain text.
 - `target="_blank"` opens the link in a new tab — use it for external links only.
-- `<img>` is self-closing — no closing tag needed.
+- `<img>` is a void element — no closing tag needed.
 - `src` defines the image source — can be a URL or a local file path.
 - `alt` describes the image for screen readers and search engines — always include it.
 
@@ -274,7 +274,7 @@
 - Created an entities-iframes-and-containers folder with HTML and MD files.
 - Used generic div containers to isolate and group related layout elements.
 - Implemented an iframe element to embed a local markdown file as a scrollable window.
-- Applied HTML entity codes like &lt; and &gt; to display raw code symbols safely in text.
+- Applied HTML entity codes like `&lt;` and `&gt;` to display raw code symbols safely in text.
 - Documented the full theory and architectural purposes of these elements in the markdown file.
 
 **Learning**
@@ -375,7 +375,7 @@
 **Learning**
 
 - The border-box configuration encapsulates padding and borders within the defined width to ensure predictable math.
-- Block elements dominate full vertical and horizontal parent layouts, enforcing document structure.
+- Block elements take the full width of their parent and start on a new line. Their height depends on the content.
 - Inline elements completely deactivate fixed dimension engines and vertical margins to preserve text sequence alignment.
 
 **Problems**
@@ -399,7 +399,7 @@
 - display: flex only affects direct children — grandchildren are unaffected unless also given display: flex.
 - justify-content controls the main axis; align-items controls the cross axis, regardless of which direction the main axis points.
 - flex-direction determines which axis is main, but does not itself change box behavior (width/height/margin respect) — that change happens once when display: flex is set on the parent.
-- align-items has a default value of stretch, which is easy to miss in row layouts (no fixed height) but becomes visible in column layouts once the container has a fixed width.
+- align-items has a default value of stretch, which is easy to miss in row layouts when all items have the same height, but becomes visible in column layouts.
 
 **Problems**
 
