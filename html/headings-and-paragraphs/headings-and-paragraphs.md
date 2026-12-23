@@ -4,8 +4,9 @@
 
 - Define content hierarchy on the page.
 - The lower the number, the more important the heading.
-- Only one `h1` per page — it tells search engines and screen readers what the page is about.
+- Use one `h1` per page. It is best practice, not a strict rule — it tells search engines and screen readers what the page is about.
 - `h2-h6` are used for subheadings and deeper structure.
+- Skipping levels is not recommended, like going from `h2` straight to `h4`.
 - Size is visual, but semantics matter — CSS can always change the appearance.
 
 ### `p`
