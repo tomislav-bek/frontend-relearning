@@ -9,21 +9,21 @@
 
 <body>
 
-	<!-- 1. Basic Video Player with Multiple Source Fallbacks -->
+	<!-- 1. Basic video player: the text shows only if the browser does not support video -->
 	<video controls width="400" preload="metadata">
-		<source src="https://w3schools.com" type="video/mp4">
+		<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
 		Your browser does not support the video tag.
 	</video>
 
-	<!-- 2. Basic Audio Player -->
+	<!-- 2. Basic audio player: the correct type for MP3 is audio/mpeg -->
 	<audio controls preload="metadata">
-		<source src="https://w3schools.com" type="video/mp3">
+		<source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
 		Your browser does not support the audio element.
 	</audio>
 
-	<!-- 3. Advanced Video Player (Autoplay, Muted, Loop, Poster Image) -->
-	<video controls autoplay muted loop poster="https://w3schools.com" width="400">
-		<source src="https://w3schools.com" type="video/mp4">
+	<!-- 3. Autoplay video: muted because browsers usually block autoplay with sound -->
+	<video controls autoplay muted loop poster="https://placehold.co/400x225" width="400">
+		<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
 		Your browser does not support the video tag.
 	</video>
 
