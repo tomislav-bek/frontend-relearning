@@ -6,9 +6,10 @@ HTML (HyperText Markup Language) is the foundational structural language of the 
 
 ## A Brief History of HTML
 
-- **1991 (HTML 1.0)**: Created by Tim Berners-Lee at CERN. It contained only 18 basic tags designed purely for sharing scientific text documents.
+- **1991 (HTML Tags)**: Created by Tim Berners-Lee at CERN. The first public description contained only 18 basic tags designed for sharing scientific text documents.
+- **1995 (HTML 2.0)**: The first official HTML standard.
 - **1999 (HTML 4.01)**: Became the web standard for a decade. However, it lacked native multimedia tags, forcing websites to rely on slow, insecure third-party plugins like Flash.
-- **2014 (HTML5)**: The modern standard. It completely modernized the web by introducing native video/audio tags, powerful semantic structural elements, and strict rules for accessibility and SEO.
+- **2014 (HTML5)**: Modernized the web by introducing native video/audio tags and semantic structural elements, which help with accessibility and SEO.
 
 ---
 
