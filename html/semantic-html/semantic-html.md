@@ -9,15 +9,16 @@
 
 ### `<nav>` — Navigation element
 
-- The `<nav>` element is used for the main navigation of a website.
+- The `<nav>` element is used for important groups of links, like the main menu.
 - It contains links to other pages or important parts of the site.
 - It helps users move through the website more easily.
+- A page can have more than one `<nav>`.
 
 ### `<main>` — Main content element
 
 - The `<main>` element contains the main content of the page.
 - It should hold the most important content that the page is about.
-- Usually there is only one `<main>` on a page.
+- A page can have only one visible `<main>`.
 
 ### `<section>` — Section element
 
@@ -46,7 +47,7 @@
 ### Small differences
 
 - `<header>` is for the top part of the page or section.
-- `<nav>` is for the main navigation links.
+- `<nav>` is for important groups of links.
 - `<main>` is for the main content only.
 - `<section>` is for a logical group of related content.
 - `<article>` is for content that can stand on its own.
