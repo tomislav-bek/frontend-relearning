@@ -42,7 +42,7 @@ HTML (HyperText Markup Language) is the foundational structural language of the 
 ### `<html lang="en">`
 
 - The root element wrapping the entire document.
-- The `lang` attribute is critical for screen readers (accessibility) and tells Google Search what language to expect.
+- The `lang` attribute tells screen readers which language to use for pronunciation. It also helps browsers offer translation.
 
 ### `<head>`
 
