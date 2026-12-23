@@ -10,6 +10,10 @@ HTML → CSS → JavaScript → React → Next.js
 
 To relearn core frontend topics step by step and document the process publicly as part of my portfolio.
 
+## Use of AI
+
+I learned frontend before and I am now getting back into it. I use AI to help write and check my notes, and to explain mistakes in my code. I review every change myself before I commit it.
+
 ## Progress
 
 ### HTML
@@ -21,7 +25,6 @@ To relearn core frontend topics step by step and document the process publicly a
 - [x] Semantic HTML
 - [x] Tables
 - [x] Audio & Video
-- [x] Attributes & Navigation
 - [x] Global Attributes & Page Navigation
 - [x] Entities, Iframes & Containers
 - [x] HTML Practice Showcase
