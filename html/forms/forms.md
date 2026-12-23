@@ -14,10 +14,10 @@
 
 ### `input` — Input element
 
-- The `input` element is used for single-line fields.
+- The `input` element is used for short values, and `type` decides what kind of field it is.
 - `type="text"` tells the browser that the field is for text.
 - `type="email"` tells the browser that the field should contain an email address.
-- `input` fields are limited because they do not show the full message at once.
+- Other types are `password`, `number`, `date`, `checkbox` and `radio`.
 
 ### `textarea` — Textarea element
 
@@ -27,9 +27,9 @@
 
 ### `button` — Button element
 
-- The `button` element is used to submit the form.
-- `type="submit"` tells the browser that the form should be sent.
-- It is the final step after filling in the fields.
+- The `button` element is a button the user can click.
+- `type="submit"` sends the form. This is the default inside a form.
+- `type="button"` does not send the form. It is used with JavaScript.
 
 ### `required` — Required attribute
 
