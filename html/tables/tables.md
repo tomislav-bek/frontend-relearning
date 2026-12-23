@@ -16,7 +16,7 @@
 
 - The `<thead>` element is used to group the header content of a table.
 - It contains the row or rows that define the titles of your columns.
-- It is useful for styling and helps screen readers read data correctly.
+- It keeps the header separate from the data and is useful for styling.
 
 ### `<tbody>` — Table body element
 
@@ -53,6 +53,7 @@
 - `scope=""` — Tells screen readers if a header cell (`<th>`) belongs to a column (`col`) or a row (`row`).
 - `colspan=""` — Merges multiple columns together into a single wide cell.
 - `rowspan=""` — Merges multiple rows together into a single tall cell.
+- Every row should add up to the same number of columns. A `rowspan` cell also counts in the rows below it.
 
 ### Small differences
 
