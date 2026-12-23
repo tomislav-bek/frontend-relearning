@@ -6,9 +6,9 @@ CSS (Cascading Style Sheets) is the foundational style sheet language of the web
 
 ## A Brief History of CSS
 
-- **1996 (CSS 1)**: Created by Håkon Wium Lie and Bert Bos to separate web content from design. It provided basic control over fonts, text alignment, and colors.
-- **1998 (CSS 2)**: Introduced page layouts via floats and absolute positioning, allowing developers to break away from table-based structures.
-- **Modern CSS (CSS3 & CSS4 Features)**: Shifted into a modular development system. It revolutionized responsive layouts with Flexbox and CSS Grid, and introduced native animations, custom properties (variables), and container queries.
+- **1996 (CSS 1)**: Created by Håkon Wium Lie and Bert Bos to separate web content from design. It provided basic control over fonts, text alignment, colors, and floats.
+- **1998 (CSS 2)**: Introduced absolute positioning and `z-index`, giving developers more layout control and helping them move away from table-based structures.
+- **Modern CSS (CSS3 and later modules)**: Shifted into a modular development system. It revolutionized responsive layouts with Flexbox and CSS Grid, and introduced native animations, custom properties (variables), and container queries.
 
 ---
 
@@ -22,7 +22,7 @@ CSS (Cascading Style Sheets) is the foundational style sheet language of the web
 ### Inheritance
 
 - Many CSS properties automatically pass down from a parent element to its children.
-- Text properties like `color`, `font-family`, and `line-height` are inherited, while structural properties like `margin`, `padding`, and `border` are never passed down.
+- Text properties like `color`, `font-family`, and `line-height` are inherited, while structural properties like `margin`, `padding`, and `border` are not inherited by default.
 
 ### CSS Anatomy
 
@@ -71,10 +71,11 @@ When a block element is said to occupy "full width," it means **100% of its pare
 
 By architectural design, inline elements (`display: inline`) are meant to flow seamlessly inside a line of text, just like individual words in a sentence.
 
-Because breaking or expanding a single word horizontally or vertically would destroy the alignment of the entire paragraph, the browser engine is programmed to explicitly disable layout box controls for these elements. As a strict technical rule:
+Because breaking or expanding a single word horizontally or vertically would destroy the alignment of the entire paragraph, the browser engine is programmed to explicitly disable layout box controls for these elements. This is how text elements like `<span>` and `<a>` behave:
 
 - **`width` and `height` properties are completely deactivated** because an inline element can only be as wide and as tall as its inner content dictates.
 - **`margin-top` and `margin-bottom` properties are completely ignored** to prevent the element from disrupting the vertical line-height of the surrounding text sequence.
+- **Exception:** `<img>` is inline by default, but it does respect `width`, `height`, and vertical margins.
 
 ---
 
