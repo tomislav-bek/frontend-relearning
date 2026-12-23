@@ -10,6 +10,7 @@
 ### `<img>` — Image element
 
 - The `<img>` element displays an image on a web page.
-- It is a self-closing tag — it has no closing tag.
+- It is a void element — it has no content and no closing tag.
 - It requires the `src` attribute to define the image source (URL or local file path).
 - The `alt` attribute provides a text description of the image — important for accessibility and SEO.
+- If the image is only decoration, use an empty `alt=""`.
