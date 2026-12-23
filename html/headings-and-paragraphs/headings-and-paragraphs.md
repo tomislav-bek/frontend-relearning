@@ -10,6 +10,9 @@
 
 ### `p`
 
-- Wraps a block of text into a paragraph.
-- All visible body text on a page goes inside a `p` tag.
-- Browsers automatically add spacing above and below each paragraph.
+- `p` means paragraph. It holds one block of text about one idea.
+- Each `p` starts on a new line, with space above and below it.
+- Extra spaces and line breaks in the code show as one space in the browser.
+- It can have inline tags inside, like `<a>`, `<strong>` and `<em>`.
+- It can't have block tags inside, like `<div>`, `<h2>` or another `<p>`.
+- For more space between paragraphs, use CSS `margin`, not empty `<p>` tags.
