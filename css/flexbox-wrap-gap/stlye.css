@@ -1,0 +1,17 @@
+* {
+	box-sizing: border-box;
+}
+
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 20px 10px;
+}
+
+.card {
+	width: 200px;
+	padding: 20px;
+	background-color: lightblue;
+	border: 1px solid darkblue;
+}
