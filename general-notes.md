@@ -1,6 +1,6 @@
-# Git & GitHub Setup Notes
+# Setup Notes: Git, GitHub & Claude
 
-Personal notes on how I set up Git and GitHub for the first time.
+Personal notes on how I set up Git, GitHub, and Claude in VS Code.
 
 ## WHAT WE SET UP
 
@@ -265,3 +265,33 @@ If a pushed commit broke the application and you need to safely roll it back wit
 - `git push` = sends commits to GitHub.
 - Global Git config = saved on the PC and applies to all projects.
 - Personal Access Token = GitHub password replacement, expires after a set time.
+
+---
+
+## CLAUDE IN VS CODE
+
+Notes on how I connected Claude to VS Code and how I use it.
+
+### Why I did this
+
+- AI is becoming a normal part of development work, and I want to learn to use it properly.
+- I want to stay up to date, but I don't want AI to replace my own understanding.
+- I still write and understand the code myself, so I can tell when AI is wrong.
+- Claude can read my files directly, so I don't have to copy code into a chat.
+
+### How I set it up
+
+1. Installed the **Claude Code** extension by Anthropic in VS Code.
+2. Opened my project folder and clicked the orange Claude icon.
+3. Signed in with **Claude.ai subscription**, which uses my Pro plan. Anthropic Console is paid separately.
+4. Changed the mode from **Auto** to **Manual**, so Claude asks before it changes a file.
+5. Created `CLAUDE.md` in the main folder with my rules. Claude reads it at the start of every new chat.
+
+### How I use it
+
+- I try first, then ask for a hint.
+- I ask for a review before I commit, and fix the problems myself.
+- I use `@` and a file name to point Claude to a file.
+- I start a new chat for each topic: `Ctrl+Shift+P` → `Claude Code: Open in New Tab`.
+- I check that the mode says **Manual** in every new chat.
+- I don't commit code I can't explain.
