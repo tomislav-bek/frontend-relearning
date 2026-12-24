@@ -427,3 +427,26 @@
 **Problems**
 
 - None.
+
+---
+
+### 24.12.2026
+
+### Claude in VS Code & Flexbox Wrap and Gap
+
+**Process**
+
+- Connected Claude to VS Code and added my rules in `CLAUDE.md`.
+- Added Claude setup notes and commit checks to `general-notes.md`.
+- Built an example with six cards, with help from AI, and tested `flex-wrap`, `gap`, and `width`.
+
+**Learning**
+
+- Without `flex-wrap`, items shrink. With it, they move to a new row.
+- In `gap: 40px 10px`, the first value is for rows and the second for columns.
+- `git diff` shows changes before I commit.
+
+**Problems**
+
+- My CSS change did not show up. I had to refresh the browser.
+- The stylesheet name had a typo. I renamed the file and corrected the link.

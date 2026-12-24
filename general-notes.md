@@ -256,6 +256,17 @@ If a pushed commit broke the application and you need to safely roll it back wit
 
 ---
 
+## CHECK BEFORE I COMMIT
+
+- `git add` → look → `git commit`. I run them one by one, not all at once.
+- `git status` shows which files changed and which will be committed.
+- `git diff` shows changes that are not added yet. It does not show new files.
+- `git diff --staged` shows what will go into the next commit.
+- If the terminal shows `(END)` or `:`, I press `q` to get out.
+- I never commit passwords or tokens.
+
+---
+
 ## KEY CONCEPTS
 
 - `cd` = change directory, used to navigate folders in terminal.
