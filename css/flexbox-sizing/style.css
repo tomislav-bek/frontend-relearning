@@ -1,0 +1,35 @@
+* {
+	box-sizing: border-box;
+}
+
+.tags {
+	display: flex;
+	gap: 10px;
+}
+
+.tag {
+	padding: 10px;
+	background-color: lightblue;
+	border: 2px solid darkblue;
+}
+
+.grow {
+	flex-grow: 1;
+}
+
+.grow-more {
+	flex-grow: 2;
+}
+
+.logo {
+	width: 200px;
+	flex-shrink: 0;
+}
+
+.menu {
+	width: 800px;
+}
+
+.equal {
+	flex-grow: 1;
+}

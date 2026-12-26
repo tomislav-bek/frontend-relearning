@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Flexbox Sizing</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+	<h1>Flexbox Sizing</h1>
+
+	<!-- flex-grow: the items share the empty space in the row -->
+	<h2>flex-grow</h2>
+	<div class="tags">
+		<div class="tag">HTML</div>
+		<div class="tag">CSS</div>
+		<div class="tag grow">JS</div>
+		<div class="tag grow-more">React</div>
+	</div>
+
+	<!-- flex-shrink: what happens when there is too little space -->
+	<h2>flex-shrink</h2>
+	<div class="tags">
+		<div class="tag logo">Logo</div>
+		<div class="tag menu">Menu</div>
+	</div>
+
+	<!-- flex: 1 makes all items equally wide -->
+	<h2>flex: 1</h2>
+	<div class="tags">
+		<div class="tag equal">HTML</div>
+		<div class="tag equal">JavaScript</div>
+		<div class="tag equal">JS</div>
+	</div>
+
+</body>
+
+</html>
