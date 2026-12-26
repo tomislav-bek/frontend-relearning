@@ -450,3 +450,24 @@
 
 - My CSS change did not show up. I had to refresh the browser.
 - The stylesheet name had a typo. I renamed the file and corrected the link.
+
+---
+
+### 26.12.2026
+
+### Flexbox Sizing
+
+**Process**
+
+- Added the Flexbox Sizing topic with examples for `flex-grow`, `flex-shrink`, and `flex: 1`.
+- Added a README with explanations.
+- Updated the main README checklist with the finished Flexbox topics.
+
+**Learning**
+
+- `flex-grow` shares only the empty space, while `flex: 1` shares the whole row.
+- `flex-shrink: 0` keeps the size of an item.
+
+**Problems**
+
+- I left test code in `style.css` and fixed it in a new commit.
