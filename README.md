@@ -35,6 +35,8 @@ I learned frontend before and I am now getting back into it. I use AI to help wr
 - [x] Advanced CSS Selectors
 - [x] Box Model Display
 - [x] Flexbox Basics
+- [x] Flexbox Wrap & Gap
+- [x] Flexbox Sizing
 - [ ] ...
 
 ### JavaScript
